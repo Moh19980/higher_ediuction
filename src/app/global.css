@@ -1,0 +1,64 @@
+/* Import Plus Jakarta Sans from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+html, body {
+  font-family: 'Plus Jakarta Sans', Helvetica, Arial, sans-serif !important;
+  background: #f7f8fa;
+  color: #212121;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: #6C63FF;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #4834d4;
+  text-decoration: underline;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #e9eef5;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5cae9;
+  border-radius: 8px;
+}
+
+/* Remove tap highlight on mobile */
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Buttons look modern by default */
+button, input, textarea, select {
+  font-family: inherit;
+  outline: none;
+}
+
+/* Utility for card shadows */
+.card {
+  box-shadow: 0 4px 24px 0 rgba(60, 72, 128, 0.06);
+  border-radius: 16px;
+  background: #fff;
+}
+
+/* Responsive text size for super modern feel */
+@media (max-width: 600px) {
+  html {
+    font-size: 15px;
+  }
+}
